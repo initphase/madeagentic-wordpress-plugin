@@ -22,6 +22,8 @@ The plugin is free and has no locked features. You connect it to your MadeAgenti
 
 The phone part is on the paid plan. It is not in the trial and not on Free. On a call the agent answers, asks what matters, takes the caller's name and number and offers a callback. It does not book calls, transfer to a person, send texts or take voicemail.
 
+Source code is maintained at https://github.com/initphase/madeagentic-wordpress-plugin.
+
 == Installation ==
 
 1. In WordPress, go to Plugins > Add New and install "MadeAgentic AI Receptionist", or upload the plugin zip.
